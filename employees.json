@@ -1,0 +1,62 @@
+{
+  "E001": {
+    "name": "Alice Johnson",
+    "department": "Engineering",
+    "leave_balance": 10,
+    "leave_history": ["2026-01-10", "2026-02-15"]
+  },
+  "E002": {
+    "name": "Bob Smith",
+    "department": "Sales",
+    "leave_balance": 8,
+    "leave_history": []
+  },
+  "E003": {
+    "name": "Charlie Brown",
+    "department": "Marketing",
+    "leave_balance": 12,
+    "leave_history": ["2026-03-01"]
+  },
+  "E004": {
+    "name": "Diana Wilson",
+    "department": "HR",
+    "leave_balance": 15,
+    "leave_history": ["2026-01-20", "2026-04-05"]
+  },
+  "E005": {
+    "name": "Ethan Davis",
+    "department": "Finance",
+    "leave_balance": 7,
+    "leave_history": []
+  },
+  "E006": {
+    "name": "Fiona Clark",
+    "department": "Operations",
+    "leave_balance": 11,
+    "leave_history": ["2026-02-28"]
+  },
+  "E007": {
+    "name": "George Miller",
+    "department": "Engineering",
+    "leave_balance": 9,
+    "leave_history": []
+  },
+  "E008": {
+    "name": "Hannah Moore",
+    "department": "Customer Support",
+    "leave_balance": 14,
+    "leave_history": ["2026-03-15"]
+  },
+  "E009": {
+    "name": "Ian Taylor",
+    "department": "Product",
+    "leave_balance": 6,
+    "leave_history": []
+  },
+  "E010": {
+    "name": "Julia Anderson",
+    "department": "Engineering",
+    "leave_balance": 13,
+    "leave_history": ["2026-02-05", "2026-05-10"]
+  }
+}
