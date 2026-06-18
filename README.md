@@ -1,11 +1,8 @@
-Project Overview: 
+##Project Overview: 
 
-This project demonstrates a Model Context Protocol (MCP) server
-built using Python and FastMCP.
+This project demonstrates a Model Context Protocol (MCP) server built using Python and FastMCP.
 
-The server integrates with Claude Desktop and allows
-employees to:
-
+The server integrates with Claude Desktop and allows employees to:
 - Check leave balances
 - View leave history
 - Apply for leave
@@ -13,7 +10,7 @@ employees to:
 
 Employee data is stored in JSON.
 
-Architecture:
+##Architecture:
 
 Claude Desktop
        ↓
@@ -22,10 +19,11 @@ MCP Server(Python/FastMCP)
 employees.json
 
 
-Example Queries:
-How many leave days does Alice have?
+##Example Queries:
 
-Apply leave for E002 on 2026-07-10
+1) How many leave days does Alice have?
 
-Show employee details for Diana Wilson
+2) Apply leave for E002 on 2026-07-10.
+
+3) Show employee details for Diana Wilson.
 
